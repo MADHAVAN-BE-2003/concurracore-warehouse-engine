@@ -1,0 +1,6 @@
+export enum OrderStatus {
+  PENDING = "PENDING",
+  RESERVED = "RESERVED",
+  SHIPPED = "SHIPPED",
+  CANCELLED = "CANCELLED",
+}
